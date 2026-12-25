@@ -1,0 +1,33 @@
+aid: dougabako-com
+name: Dougabako
+description: 'Dougabako is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/dougabako-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-25'
+modified: '2026-12-25'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://dougabako.com/en/
+- type: Documentation
+  url: https://dougabako.com/en/developers/
+x-submission-notes: OWNER SUBMISSION. Please consider Dougabako, an independently run project in Japan,
+  for a free catalog listing. The inspection API flags overlapping SRT or WebVTT cues, short YouTube chapters
+  and missing deliverables from submitted text, file lists and measurements. It needs no video upload.
+  The documentation includes a before-and-after demo with no sign-in. OpenAPI 3.1 https://dougabako.com/openapi.json
+  POST https://dougabako.com/api/v1/inspect Streamable HTTP MCP https://dougabako.com/api/v1/mcp (inspect_video)
+  Local CLI and stdio MCP https://dougabako.com/inspect/Dougabako-Inspect.zip The hosted API and MCP share
+  an allowance of 30 free checks per account per day during preview, resetting at midnight JST w
+x-submission-probe: 12-25 root 200, invented path 404; OpenAPI 200, 2 paths; MCP 2 tools keyless
